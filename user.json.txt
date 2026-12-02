@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Shin",
+    "birthday": "August 25, 2005",
+    "profile": "Shin.png"
+  },
+  {
+    "name": "Hades Zacharielle",
+    "birthday": "March 14, 2003",
+    "profile": "Hades-Zacharielle.png"
+  },
+  {
+    "name": "Ycá Aekishea Louzvendt",
+    "birthday": "November 2, 2004",
+    "profile": "Aekishea-Louzvendt.png"
+  },
+  {
+    "name": "Kayleigh",
+    "birthday": "June 30, 2006",
+    "profile": "Kayleigh.png"
+  },
+  {
+    "name": "Kurt Xaivery",
+    "birthday": "January 19, 2002",
+    "profile": "Kurt-Xaivery.png"
+  }
+]
